@@ -1,15 +1,10 @@
 import React from "react";
-import chatgptimg5 from "../assets/chatgptimg5.png";
+
 export function About() {
-    const styles = {
-        marginLeft: '60px',
-        marginRight: '50px',
-        padding:'10px',
-    }
     return (
-        <div style={styles}>
-            <h1 style={{marginTop: '30px', marginBottom: '15px' }}>Detailed Information about career path page </h1>
-            <ol style={{marginLeft: '20px',marginBottom:'30px'}}>
+        <div className="about-container">
+            <h1 className="about-heading">Detailed Information about career path page</h1>
+            <ol className="about-list">
                 <li>
                     On the Career Path page, the information is arranged in a structured, layered format that makes it easy for students to explore
                     their future options step by step.
@@ -42,7 +37,86 @@ export function About() {
                     approach makes the process of career guidance more organized, clear, and personalized.
                 </li>
             </ol>
-            <img src={chatgptimg5} style={{height:'70vh', width:'100%', objectFit:'cover',borderRadius:'20px'}}></img>
+
+            <h1 className="about-heading">Detailed Information about government path page</h1>
+            <ol className="about-list">
+                <li>
+                    On the Government Path page, the information is arranged in a structured, two-layer format that makes it easy for students to
+                    explore government career opportunities step by step.
+                </li>
+                <li>
+                    The first layer displays all major government exams that students can pursue after Class 10 and higher qualifications, such as
+                    APPSC Group 1, APPSC Group 2, SSC CGL, UPSC Civil Services, and more.
+                </li>
+                <li>
+                    For each exam, students can find detailed information including the purpose of the exam, duration, eligibility criteria,
+                    and exam type. This layer helps students start broadly by understanding which exams match their interests, skills, and
+                    qualifications.
+                </li>
+                <li>
+                    Once an exam is selected, the second layer provides information about the jobs that can be obtained by clearing that exam.
+                    For example, clearing APPSC Group 1 can lead to positions such as Deputy Collector, Assistant Commissioner, or other
+                    administrative roles. For each job, students can explore the role description, salary, career growth opportunities, and other benefits.
+                </li>
+                <li>
+                    This layer also includes preparation tips and details of required entrance exams.
+                    It provides guidance to help students plan their journey effectively.
+                </li>
+                <li>
+                    This structured form ensures clear understanding. Students can start broadly by selecting a government exam, then gradually
+                    explore the jobs associated with that exam, along with their requirements, salary, and career growth. This step-by-step approach
+                    makes government career guidance more organized, clear, and practical.
+                </li>
+            </ol>
+
+            <style>
+                {
+                    `.about-container {
+  margin-left: 60px;
+  margin-right: 50px;
+  padding: 10px;
+}
+
+.about-heading {
+  margin-top: 30px;
+  margin-bottom: 15px;
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: cyan;
+}
+
+.about-list {
+  margin-left: 20px;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+
+
+@media (max-width: 478px) {
+  .about-container {
+    margin: 15px;
+    padding: 6px;
+  }
+
+  .about-heading {
+    font-size: 1.2rem;
+    text-align: center;
+    margin-top:10px;
+    margin-bottom:5px;
+    color: cyan;
+  }
+
+  .about-list {
+    margin-left: 10px;
+    font-size: 0.8rem;
+    line-height: 1.6;
+    margin-bottom:10px;
+  }
+}
+`
+                }
+            </style>
         </div>
-    )
+    );
 }

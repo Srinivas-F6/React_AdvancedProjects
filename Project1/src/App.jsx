@@ -1,7 +1,8 @@
 import React,{ useState } from 'react'
 import {Routes,Route} from 'react-router-dom'
 import Home from './components/home'
-import CareerPath from './components/careerpath'
+import CareerPath from './components/careerpath/careerpath'
+import { Govtpath } from './components/government/govtpath'
 import { About } from './components/About'
 import { Login } from './components/login'
 import { Registration } from './components/registration'
@@ -19,6 +20,7 @@ function App() {
           <Route path="/registration" element={<Registration/>}/>
           <Route path="/login" element={<Login/>}/>
           <Route path="*" element={<h2>Page Not Found</h2>} />
+          <Route path='/govtpath' element={<Govtpath/>}/>
       </Routes>
     </>
   )

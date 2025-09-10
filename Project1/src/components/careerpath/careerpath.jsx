@@ -7,7 +7,6 @@ import data from './careerguaid_data.json';
 
 function CareerPath() {
   const [aftertenth, setAfterTenth] = useState(null);
-  const [entranceexam, setEntranceExam] = useState(null);
   const [aftertwelve, setAfterTwelve] = useState(null);
   const [destination, setDestination] = useState(null);
 
