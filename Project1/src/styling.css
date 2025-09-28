@@ -8,7 +8,9 @@
 
 body {
   font-family: Arial, Helvetica, sans-serif;
-  background-color: black;
+  background: 
+    linear-gradient(135deg, #064232 50%, #0F828C 50%);
+  background-blend-mode: normal;
   background-attachment: fixed;
   background-repeat: no-repeat;
   background-position: right top;

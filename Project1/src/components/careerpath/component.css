@@ -43,6 +43,7 @@
     border:  2px groove #46eaf9;
     border-radius: 30px;
     animation: rotate infinite normal 1s;
+    background: linear-gradient(135deg, #3d0642 50%, #075B5E);
 }
 
 @keyframes rotate{
@@ -131,6 +132,7 @@
         border-radius: 20px;
         font-size: 0.8em;
         line-height: 1.6;
+
     }
 
     .explore {
