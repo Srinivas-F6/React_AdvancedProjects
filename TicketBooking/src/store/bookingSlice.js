@@ -22,7 +22,7 @@ export const getDetails = createAsyncThunk(
 
 export const cancelBooking = createAsyncThunk(
     "get/cancelDetails",
-    async(number,source,destination)=>{
+    async({number,source,destination})=>{
         console.log("entered")
         const del = await axios.get("http://localhost:8080/get/canceled/details",number, source, destination);
         console.log(`http://localhost:8080/get/canceled/details/${number}/${source}/${destination}`);
