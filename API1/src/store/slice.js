@@ -6,7 +6,7 @@ export const fetching = createAsyncThunk(
         console.log(username);
         const res = await axios.get(`https://api.github.com/users/${username}`);
         console.log(res.data);
-        return res.data;
+         return res.data;
     }
 )
 

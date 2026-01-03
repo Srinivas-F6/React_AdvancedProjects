@@ -7,8 +7,7 @@ import { fetching } from './store/slice'
 function App() {
   const [count, setCount] = useState(0)
 
-  const data = useSelector((state) => state.slices.list)
-  const loading = useSelector((state) => state.slices.loading)
+  const {data,loading} = useSelector((state) => state.slices)
 
   console.log(data);
   const dispatch = useDispatch();

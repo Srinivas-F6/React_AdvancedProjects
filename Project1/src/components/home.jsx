@@ -58,7 +58,7 @@ function Home() {
         {
 
 
-          `.home-container {
+  `.home-container {
   margin: 30px;
   padding: 13px 20px;
 }
